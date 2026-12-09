@@ -1,2 +1,2 @@
-# efinance-releases
-EFİNANCE quraşdırıcıları və yeniləmələri
+# ledgepro-releases
+LedgePro quraşdırıcıları və yeniləmələri
